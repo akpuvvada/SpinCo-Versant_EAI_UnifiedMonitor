@@ -1,0 +1,217 @@
+2025-09-04_13:14:02 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:14:02 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9222,tcp://eclaplp00928lb.bwt3.com:9224
+2025-09-04_13:14:02 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928lb.bwt3.com:9322,tcp://eclaplp00928la.bwt3.com:9324
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9922,tcp://eclaplp00928lb.bwt3.com:9924
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7222,tcp://eclaplq00112lb.bwt3.com:7224
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112lb.bwt3.com:7322,tcp://eclaplq00112la.bwt3.com:7324
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7922,tcp://eclaplq00112lb.bwt3.com:7924
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6222,tcp://eclapld00188lb.bwt3.com:6224
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188lb.bwt3.com:6322,tcp://eclapld00188la.bwt3.com:6324
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6922,tcp://eclapld00188lb.bwt3.com:6924
+2025-09-04_13:14:03 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run email sent!
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9222,tcp://eclaplp00928lb.bwt3.com:9224
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928lb.bwt3.com:9322,tcp://eclaplp00928la.bwt3.com:9324
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9922,tcp://eclaplp00928lb.bwt3.com:9924
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7222,tcp://eclaplq00112lb.bwt3.com:7224
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112lb.bwt3.com:7322,tcp://eclaplq00112la.bwt3.com:7324
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7922,tcp://eclaplq00112lb.bwt3.com:7924
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6222,tcp://eclapld00188lb.bwt3.com:6224
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188lb.bwt3.com:6322,tcp://eclapld00188la.bwt3.com:6324
+2025-09-04_13:15:10 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6922,tcp://eclapld00188lb.bwt3.com:6924
+2025-09-04_13:15:11 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run email sent!
+2025-09-04_13:16:31 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldblp00021c0.bwt3.com:16000/p00122.bwt3.com
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldblq00053.bwt3.com:17000/q00044.bwt3.com
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldbld00067.bwt3.com:17000/d00036.bwt3.com
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9222,tcp://eclaplp00928lb.bwt3.com:9224
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928lb.bwt3.com:9322,tcp://eclaplp00928la.bwt3.com:9324
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9922,tcp://eclaplp00928lb.bwt3.com:9924
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7222,tcp://eclaplq00112lb.bwt3.com:7224
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112lb.bwt3.com:7322,tcp://eclaplq00112la.bwt3.com:7324
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7922,tcp://eclaplq00112lb.bwt3.com:7924
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6222,tcp://eclapld00188lb.bwt3.com:6224
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188lb.bwt3.com:6322,tcp://eclapld00188la.bwt3.com:6324
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6922,tcp://eclapld00188lb.bwt3.com:6924
+2025-09-04_13:16:32 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run email sent!
+2025-09-04_13:17:21 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:17:21 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldblp00021c0.bwt3.com:16000/p00122.bwt3.com
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldblq00053.bwt3.com:17000/q00044.bwt3.com
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.DTAC_CEH_Monitor_TimerTask run Report Sent - jdbc:oracle:thin:@ecldbld00067.bwt3.com:17000/d00036.bwt3.com
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9222,tcp://eclaplp00928lb.bwt3.com:9224
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928lb.bwt3.com:9322,tcp://eclaplp00928la.bwt3.com:9324
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplp00928la.bwt3.com:9922,tcp://eclaplp00928lb.bwt3.com:9924
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7222,tcp://eclaplq00112lb.bwt3.com:7224
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112lb.bwt3.com:7322,tcp://eclaplq00112la.bwt3.com:7324
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclaplq00112la.bwt3.com:7922,tcp://eclaplq00112lb.bwt3.com:7924
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6222,tcp://eclapld00188lb.bwt3.com:6224
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188lb.bwt3.com:6322,tcp://eclapld00188la.bwt3.com:6324
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run 
+Connecting to tcp://eclapld00188la.bwt3.com:6922,tcp://eclapld00188lb.bwt3.com:6924
+2025-09-04_13:17:22 INFO com.arcs.versant.monitoring.TIB_EMS_Monitor_TimerTask run email sent!
+2025-09-04_13:20:15 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:20:15 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:22:07 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:22:07 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:25:38 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclaplp00928la.bwt3.com
+2025-09-04_13:26:00 SEVERE com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run null
+com.jcraft.jsch.JSchException: channel is not opened.
+	at com.jcraft.jsch.Channel.sendChannelOpen(Channel.java:765)
+	at com.jcraft.jsch.Channel.connect(Channel.java:151)
+	at com.jcraft.jsch.Channel.connect(Channel.java:145)
+	at com.arcs.versant.monitoring.UnixServerMonitor_TimerTask.run(UnixServerMonitor_TimerTask.java:116)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:572)
+	at java.base/java.util.TimerThread.run(Timer.java:522)
+
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:36:53 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:19 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:39:20 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.Versant_EAI_UnifiedMonitor main Ruuning in 'Test' mode.
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:26 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Skipped Commented Line
+2025-09-04_13:46:27 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00188la.bwt3.com
+2025-09-04_13:46:28 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:28 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:28 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00188lb.bwt3.com
+2025-09-04_13:46:29 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:29 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:29 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187la.bwt3.com
+2025-09-04_13:46:30 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:30 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:30 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187lb.bwt3.com
+2025-09-04_13:46:32 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:32 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:32 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187lc.bwt3.com
+2025-09-04_13:46:33 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:33 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:33 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187ld.bwt3.com
+2025-09-04_13:46:34 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:34 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:34 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187le.bwt3.com
+2025-09-04_13:46:35 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:35 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:35 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187lf.bwt3.com
+2025-09-04_13:46:36 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:36 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:36 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run Connected : eclapld00187lg.bwt3.com
+2025-09-04_13:46:37 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run exit-status: 0
+2025-09-04_13:46:37 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run DONE
+2025-09-04_13:46:37 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run <html><head><style>table, th, td { border: 1px solid black; border-collapse: collapse; }</style></head><body><h2>Unix Servers CPU Usage Monitor (BW/Adapters/EMS/etc. | All Environments) - List of servers thta have high CPU Usage at 2025.09.04 13:46: </h2><br><table><tr><th>Server</th><th>CPU</th><th>#of CPUs</th></tr></table><br>Color code : <ul><li><font style=color:purple><b>Danger</b></font> - Very critical and needs to address immediately</li><li><font style=color:red><b>Warning</b></font> - Reaching critical, take action as soon as possible</li><li><font style=color:orange><b>Caution</b></font> - Monitor and try to resolve as Medium priority</li><li><font style=color:blue><b>Notice</b></font> - Resolve as Low Priority</li><li><font style=color:black><b>Other</b></font> - No action required</li></ul></body></html>
+2025-09-04_13:46:37 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run <html><head><style>table, th, td { border: 1px solid black; border-collapse: collapse; }</style></head><body><h2>Unix Servers Memory Usage Monitor (BW/Adapters/EMS/etc. | All Environments) - List of servers that have high Memory Usage at 2025.09.04 13:46: </h2><br><table><tr><th>Server</th><th>Used Memory %</th><th>Total</th><th>Available</th></tr></table><br>Color code : <ul><li><font style=color:purple><b>Danger</b></font> - Very critical and needs to address immediately</li><li><font style=color:red><b>Warning</b></font> - Reaching critical, take action as soon as possible</li><li><font style=color:orange><b>Caution</b></font> - Monitor and try to resolve as Medium priority</li><li><font style=color:blue><b>Notice</b></font> - Resolve as Low Priority</li><li><font style=color:black><b>Other</b></font> - No action required</li></ul></body></html>
+2025-09-04_13:46:37 INFO com.arcs.versant.monitoring.UnixServerMonitor_TimerTask run <html><head><style>table, th, td { border: 1px solid black; border-collapse: collapse; }</style></head><body><h2>Unix Servers DiskSpace Usage Monitor (BW/Adapters/EMS/etc. | All Environments) - List of servers that have high DiskSpace Usage at 2025.09.04 13:46: </h2><br><table><tr><th rowspan=2>Server</th><th colspan=10>Used Space %</th></tr><tr><th>/var/tibco</th><th>/usr/tibco</th><th>/tibco_installables</th><th>/tibco_ems/datastore</th><th>/DST/TVD</th><th>/tvd_youtube_report</th><th>/tvrocs_ratings</th><th>/tibco_files</th><th>/api_logs</th><th>/ParisReports</th></tr></table><br>Color code : <ul><li><font style=color:purple><b>Danger</b></font> - Very critical and needs to address immediately</li><li><font style=color:red><b>Warning</b></font> - Reaching critical, take action as soon as possible</li><li><font style=color:orange><b>Caution</b></font> - Monitor and try to resolve as Medium priority</li><li><font style=color:blue><b>Notice</b></font> - Resolve as Low Priority</li><li><font style=color:black><b>Other</b></font> - No action required</li></ul></body></html>
